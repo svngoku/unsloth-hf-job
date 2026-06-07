@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.uv/
+
+# Training / model outputs
+sft-text-output/
+sft-gemma4-output/
+vlm-*-output/
+outputs/
+*.safetensors
+checkpoint-*/
+
+# Local data / caches
+*.parquet
+*.jsonl
+.cache/
+ahsft_card/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
